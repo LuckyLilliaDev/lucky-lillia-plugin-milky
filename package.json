@@ -110,6 +110,20 @@
         "ntWebApi": "NTQQ Web 接口"
       }
     },
-    "webui": "./lib/client/index.js"
+    "webui": "./lib/client/index.js",
+    "args": {
+      "--milky-host": "http.host",
+      "--milky-port": "http.port",
+      "--milky-token": "http.accessToken",
+      "--milky-webhook-url": "webhook.urls",
+      "--milky-webhook-token": "webhook.accessToken"
+    },
+    "env": {
+      "MILKY_HOST": "http.host",
+      "MILKY_PORT": "http.port",
+      "MILKY_TOKEN": "http.accessToken",
+      "MILKY_WEBHOOK_URL": "webhook.urls",
+      "MILKY_WEBHOOK_TOKEN": "webhook.accessToken"
+    }
   }
 }
