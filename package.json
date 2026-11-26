@@ -111,19 +111,12 @@
       }
     },
     "webui": "./lib/client/index.js",
-    "args": {
-      "--milky-host": "http.host",
-      "--milky-port": "http.port",
-      "--milky-token": "http.accessToken",
-      "--milky-webhook-url": "webhook.urls",
-      "--milky-webhook-token": "webhook.accessToken"
-    },
-    "env": {
-      "MILKY_HOST": "http.host",
-      "MILKY_PORT": "http.port",
-      "MILKY_TOKEN": "http.accessToken",
-      "MILKY_WEBHOOK_URL": "webhook.urls",
-      "MILKY_WEBHOOK_TOKEN": "webhook.accessToken"
-    }
+    "launch": [
+      { "field": "http.host", "arg": "--milky-host", "env": "MILKY_HOST" },
+      { "field": "http.port", "arg": "--milky-port", "env": "MILKY_PORT" },
+      { "field": "http.accessToken", "arg": "--milky-token", "env": "MILKY_TOKEN" },
+      { "field": "webhook.urls", "arg": "--milky-webhook-url", "env": "MILKY_WEBHOOK_URL" },
+      { "field": "webhook.accessToken", "arg": "--milky-webhook-token", "env": "MILKY_WEBHOOK_TOKEN" }
+    ]
   }
 }
