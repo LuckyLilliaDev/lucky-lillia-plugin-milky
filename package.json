@@ -114,6 +114,7 @@
     "launch": [
       { "field": "http.host", "arg": "--milky-host", "env": "MILKY_HOST" },
       { "field": "http.port", "arg": "--milky-port", "env": "MILKY_PORT" },
+      { "field": "http.prefix", "arg": "--milky-prefix", "env": "MILKY_PREFIX" },
       { "field": "http.accessToken", "arg": "--milky-token", "env": "MILKY_TOKEN" },
       { "field": "webhook.urls", "arg": "--milky-webhook-url", "env": "MILKY_WEBHOOK_URL" },
       { "field": "webhook.accessToken", "arg": "--milky-webhook-token", "env": "MILKY_WEBHOOK_TOKEN" }
